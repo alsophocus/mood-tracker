@@ -1,0 +1,29 @@
+# Build artifacts
+build/
+.dart_tool/
+.packages
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Misc
+.DS_Store
+*.log
+.env.local
+.env.*.local
+
+# Test
+test/
+coverage/
+
+# Documentation
+*.md
+docs/
